@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Disallow: /contact.html
+Disallow: /privacy.html
+Disallow: /terms.html
+
+Sitemap: https://fitcalc-hub.com/sitemap.xml

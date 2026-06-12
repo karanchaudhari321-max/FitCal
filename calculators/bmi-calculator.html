@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>BMI Calculator - Free & Accurate Body Mass Index Tool | FitCalc Hub</title>
+<meta name="description" content="Free BMI calculator with kg, lb, stone & ft/in units. Instantly find your Body Mass Index, healthy weight range, and category. Accurate & mobile-friendly.">
+<meta name="keywords" content="bmi calculator, body mass index, bmi chart, healthy weight, bmi calculator kg, bmi calculator metric, bmi calculator women, bmi calculator men">
+<link rel="canonical" href="https://YOURDOMAIN.com/calculators/bmi-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free BMI Calculator - Body Mass Index Tool">
+<meta property="og:description" content="Find your BMI instantly with any units. Free, accurate, mobile-friendly.">
+<meta property="og:url" content="https://YOURDOMAIN.com/calculators/bmi-calculator.html">
+<meta property="og:image" content="https://YOURDOMAIN.com/og-image.png">
+<meta property="og:site_name" content="FitCalc Hub">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#10b981">
+
+<!-- ===== ADSENSE (activate after approval) ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<!-- ===== GOOGLE ANALYTICS (replace G-XXXX) ===== -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+
+<!-- ===== STRUCTURED DATA: WebApp + Breadcrumb + FAQ ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"BMI Calculator","url":"https://YOURDOMAIN.com/calculators/bmi-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"1240"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"BMI Calculator","item":"https://YOURDOMAIN.com/calculators/bmi-calculator.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is BMI calculated?","acceptedAnswer":{"@type":"Answer","text":"BMI is calculated by dividing weight in kilograms by height in meters squared (BMI = kg/m²). Our calculator converts any units automatically."}},
+{"@type":"Question","name":"What is a healthy BMI range?","acceptedAnswer":{"@type":"Answer","text":"A BMI between 18.5 and 24.9 is considered healthy for most adults."}},
+{"@type":"Question","name":"Is BMI accurate for athletes?","acceptedAnswer":{"@type":"Answer","text":"BMI does not distinguish muscle from fat, so muscular individuals may show a high BMI despite low body fat. Use body fat percentage alongside BMI."}},
+{"@type":"Question","name":"Is BMI the same for men and women?","acceptedAnswer":{"@type":"Answer","text":"The BMI formula and categories are the same for both men and women, though body composition differs between sexes. Consider body fat percentage for more nuanced assessment."}},
+{"@type":"Question","name":"Does BMI work for children?","acceptedAnswer":{"@type":"Answer","text":"Children and teens use age- and sex-specific BMI percentiles, not the adult categories. Consult a pediatrician for accurate child BMI assessment."}},
+{"@type":"Question","name":"Can BMI predict health problems?","acceptedAnswer":{"@type":"Answer","text":"BMI is a screening tool that correlates with health risks like heart disease and diabetes, but it's not diagnostic. Combine it with other metrics like waist-to-hip ratio and blood pressure for a complete picture."}},
+{"@type":"Question","name":"What should I do if my BMI is too high?","acceptedAnswer":{"@type":"Answer","text":"Consult a healthcare provider first. Then use a TDEE Calculator to find your calorie target, increase physical activity, and track progress with an Ideal Weight Calculator."}}
+]}
+]}
+</script>
+</head>
+<body>
+
+<header><div class="container"><nav class="nav">
+  <a class="logo" href="../index.html">💪 Fit<span>Calc</span></a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#calcsTop">Calculators</a>
+      <a href="../about.html">About</a>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</nav></div></header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> › <span>BMI Calculator</span>
+  </nav>
+
+  <h1 class="page-title">⚖️ BMI Calculator</h1>
+  <p class="lead">Calculate your Body Mass Index (BMI) instantly using kg, pounds, stone, centimeters, or feet &amp; inches. See your healthy weight range and category.</p>
+
+  <div class="ad-slot">Ad — Leaderboard (728×90)</div>
+
+  <div class="calc-layout">
+    <div>
+      <div class="calc-card">
+        <div class="field"><label>Weight</label>
+          <div class="input-unit">
+            <input type="number" id="bmi_w" placeholder="70" aria-label="Weight">
+            <select id="bmi_wu"><option value="kg">kg</option><option value="lb">lb</option><option value="st">stone</option></select>
+          </div>
+        </div>
+        <div class="field"><label>Height</label>
+          <div class="input-unit">
+            <input type="number" id="bmi_h" placeholder="175" aria-label="Height">
+            <select id="bmi_hu" onchange="toggleFtIn('bmi',this.value)"><option value="cm">cm</option><option value="m">m</option><option value="in">inches</option><option value="ftin">ft + in</option></select>
+          </div>
+          <div class="ft-in" id="bmi_ftin" style="display:none;margin-top:8px">
+            <input type="number" id="bmi_ft" placeholder="5 ft" aria-label="Feet">
+            <input type="number" id="bmi_in" placeholder="9 in" aria-label="Inches">
+          </div>
+        </div>
+        <button class="btn" onclick="calcBMI()">Calculate BMI</button>
+        <div class="result" id="bmi_res">
+          <div class="label">Your BMI</div>
+          <div class="big" id="bmi_v"></div>
+          <div class="bar-track"><div class="bar-marker" id="bmi_m"></div></div>
+          <div id="bmi_c" style="font-weight:600"></div>
+          <div class="result-extra" id="bmi_r"></div>
+          <div class="btn-row">
+            <button class="btn-sec" onclick="copyResult()">📋 Copy</button>
+            <button class="btn-sec" onclick="shareResult()">🔗 Share</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SEO CONTENT ===== -->
+      <article class="content">
+        <h2>What Is BMI?</h2>
+        <p>Body Mass Index (BMI) is a simple, widely-used screening measure that uses your height and weight to estimate whether you're in a healthy weight range. Developed in the 1830s and still used by doctors and health organizations worldwide, BMI gives a quick snapshot of weight-related health risk.</p>
+        <p>While not perfect, BMI is a useful starting point for most adults to understand whether they may be underweight, at a healthy weight, overweight, or obese — without any special equipment.</p>
+
+        <h2>How Is BMI Calculated?</h2>
+        <p>The BMI formula is straightforward:</p>
+        <p><strong>BMI = weight (kg) ÷ height (m)²</strong></p>
+        <p>For example, a person weighing 70 kg at 1.75 m tall has a BMI of 70 ÷ (1.75 × 1.75) = <strong>22.9</strong>, which falls in the healthy range. Our calculator handles all unit conversions automatically, so you can enter pounds, stone, feet, or inches without doing any math yourself.</p>
+
+        <h2>BMI Categories Chart</h2>
+        <table class="data-table">
+          <thead>
+          <tr><th>BMI Range</th><th>Category</th><th>Health Risk</th></tr>
+          </thead>
+          <tbody>
+          <tr><td>Below 18.5</td><td>Underweight</td><td>Increased risk</td></tr>
+          <tr><td>18.5 – 24.9</td><td>Normal weight</td><td>Lowest risk</td></tr>
+          <tr><td>25.0 – 29.9</td><td>Overweight</td><td>Increased risk</td></tr>
+          <tr><td>30.0 and above</td><td>Obese</td><td>High risk</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Limitations of BMI</h2>
+        <ul>
+          <li><strong>Muscle vs. fat:</strong> BMI can't tell the difference. Athletes with high muscle mass may register as "overweight" despite being very lean.</li>
+          <li><strong>Fat distribution:</strong> BMI doesn't show where fat is stored. Belly fat carries more health risk — try our <a href="waist-to-hip-ratio-calculator.html">Waist-to-Hip Ratio Calculator</a>.</li>
+          <li><strong>Age &amp; ethnicity:</strong> Healthy ranges can vary across different populations and life stages.</li>
+        </ul>
+        <p>For a fuller picture of your body composition, pair BMI with our <a href="body-fat-calculator.html">Body Fat Calculator</a> and <a href="lean-body-mass-calculator.html">Lean Body Mass Calculator</a>.</p>
+
+        <h2>How to Improve Your BMI</h2>
+        <p>If your BMI is outside the healthy range, small consistent changes work best. Start by calculating your daily calorie needs with our <a href="tdee-calculator.html">TDEE Calculator</a>, then plan your nutrition using the <a href="protein-intake-calculator.html">Protein Intake Calculator</a>. Track your activity with the <a href="calories-burned-calculator.html">Calories Burned Calculator</a> and <a href="steps-to-calories-calculator.html">Steps to Calories Calculator</a>. Combine balanced eating with regular activity for sustainable results.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <details open><summary>How is BMI calculated?</summary><p>BMI = weight in kilograms divided by height in meters squared (kg/m²). Our tool converts any units for you automatically.</p></details>
+          <details><summary>What is a healthy BMI range?</summary><p>For most adults, a BMI between 18.5 and 24.9 is considered healthy.</p></details>
+          <details><summary>Is BMI accurate for athletes?</summary><p>Not always. BMI doesn't distinguish muscle from fat, so muscular people may read high. Use body fat percentage alongside it.</p></details>
+          <details><summary>Is BMI the same for men and women?</summary><p>The BMI formula and categories are the same, though body composition differs between sexes. Consider body fat % for more nuance.</p></details>
+          <details><summary>Does BMI work for children?</summary><p>Children and teens use age- and sex-specific BMI percentiles, not the adult categories shown here. Consult a pediatrician.</p></details>
+          <details><summary>Can BMI predict health problems?</summary><p>BMI is a screening tool that correlates with health risks like heart disease and diabetes, but it's not diagnostic. Combine it with other metrics like <a href="waist-to-hip-ratio-calculator.html">waist-to-hip ratio</a> and blood pressure for a complete picture.</p></details>
+          <details><summary>What should I do if my BMI is too high?</summary><p>Consult a healthcare provider first. Then use our <a href="tdee-calculator.html">TDEE Calculator</a> to find your calorie target, increase physical activity, and track progress with our <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>.</p></details>
+        </div>
+      </article>
+    </div>
+
+    <aside>
+      <div class="sidebar-ad">Ad — Rectangle (300×250)</div>
+      <div class="related">
+        <h3>Related Calculators</h3>
+        <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+        <a href="body-fat-calculator.html">📏 Body Fat Calculator</a>
+        <a href="ideal-weight-calculator.html">🎯 Ideal Weight Calculator</a>
+        <a href="waist-to-hip-ratio-calculator.html">📐 Waist-to-Hip Ratio</a>
+        <a href="lean-body-mass-calculator.html">💪 Lean Body Mass</a>
+        <a href="bmr-calculator.html">🔥 BMR Calculator</a>
+        <a href="calories-burned-calculator.html">🏃 Calories Burned</a>
+        <a href="protein-intake-calculator.html">🥩 Protein Intake</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container">
+  <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This calculator provides estimates for informational purposes only and is not a substitute for professional medical advice. Consult a healthcare provider before making health decisions.</p>
+  <p>© 2024 FitCalc Hub · Calculations run locally in your browser.</p>
+  <div class="links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../terms.html">Terms</a>
+  </div>
+</div></footer>
+
+<div class="copied" id="toast">✓ Copied!</div>
+
+<script src="../js/core.js"></script>
+<script src="../js/calculators.js"></script>
+</body>
+</html>

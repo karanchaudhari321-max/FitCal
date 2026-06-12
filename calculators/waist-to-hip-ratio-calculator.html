@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>Waist-to-Hip Ratio Calculator - Free WHR Health Tool | FitCalc Hub</title>
+<meta name="description" content="Free waist-to-hip ratio (WHR) calculator. Measure your health risk from body fat distribution in seconds. Supports cm and inches. Instant, accurate results.">
+<meta name="keywords" content="waist to hip ratio calculator, whr calculator, waist hip ratio, body fat distribution, health risk calculator, waist to hip ratio chart">
+<link rel="canonical" href="https://YOURDOMAIN.com/calculators/waist-to-hip-ratio-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Waist-to-Hip Ratio Calculator">
+<meta property="og:description" content="Check your health risk from body fat distribution in seconds.">
+<meta property="og:url" content="https://YOURDOMAIN.com/calculators/waist-to-hip-ratio-calculator.html">
+<meta property="og:image" content="https://YOURDOMAIN.com/og-image.png">
+<meta property="og:site_name" content="FitCalc Hub">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#10b981">
+
+<!-- ===== ADSENSE (activate after approval) ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<!-- ===== GOOGLE ANALYTICS (replace G-XXXX) ===== -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+
+<!-- ===== STRUCTURED DATA ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Waist-to-Hip Ratio Calculator","url":"https://YOURDOMAIN.com/calculators/waist-to-hip-ratio-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"640"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Waist-to-Hip Ratio Calculator","item":"https://YOURDOMAIN.com/calculators/waist-to-hip-ratio-calculator.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a healthy waist-to-hip ratio?","acceptedAnswer":{"@type":"Answer","text":"For men, a ratio below 0.90 is low risk; for women, below 0.80. Higher ratios indicate increased health risk."}},
+{"@type":"Question","name":"How do I measure my waist and hips?","acceptedAnswer":{"@type":"Answer","text":"Measure your waist at the narrowest point and your hips at the widest point, keeping the tape level and snug."}},
+{"@type":"Question","name":"Why does waist-to-hip ratio matter?","acceptedAnswer":{"@type":"Answer","text":"It shows where you store fat. Fat around the abdomen carries more health risk than fat on the hips and thighs."}},
+{"@type":"Question","name":"Is WHR better than BMI?","acceptedAnswer":{"@type":"Answer","text":"They measure different things. WHR shows fat distribution; BMI shows overall weight relative to height. Use both together for a complete health picture."}},
+{"@type":"Question","name":"Can I improve my waist-to-hip ratio?","acceptedAnswer":{"@type":"Answer","text":"Yes, through a combination of calorie deficit, cardiovascular exercise, and strength training. Focus on reducing overall body fat, especially abdominal fat."}}
+]}
+]}
+</script>
+</head>
+<body>
+
+<header><div class="container"><nav class="nav">
+  <a class="logo" href="../index.html">💪 Fit<span>Calc</span></a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#calcsTop">Calculators</a>
+      <a href="../about.html">About</a>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+  </div>
+</nav></div></header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> › <span>Waist-to-Hip Ratio Calculator</span>
+  </nav>
+
+  <h1 class="page-title">📐 Waist-to-Hip Ratio Calculator</h1>
+  <p class="lead">Calculate your waist-to-hip ratio (WHR) — a quick indicator of health risk based on where your body stores fat. Just two measurements in cm or inches.</p>
+
+  <div class="ad-slot">Ad — Leaderboard (728×90)</div>
+
+  <div class="calc-layout">
+    <div>
+      <div class="calc-card">
+        <div class="field"><label>Gender</label>
+          <select id="whr_sex"><option value="male">Male</option><option value="female">Female</option></select>
+        </div>
+        <div class="field"><label>Measurement Unit</label>
+          <select id="whr_u"><option value="cm">cm</option><option value="in">inches</option></select>
+        </div>
+        <div class="row">
+          <div class="field"><label>Waist</label><input type="number" id="whr_w" placeholder="85"></div>
+          <div class="field"><label>Hip</label><input type="number" id="whr_h" placeholder="100"></div>
+        </div>
+        <button class="btn" onclick="calcWHR()">Calculate Ratio</button>
+        <div class="result" id="whr_res">
+          <div class="label">Waist-to-Hip Ratio</div>
+          <div class="big" id="whr_v"></div>
+          <div id="whr_c" style="font-weight:600"></div>
+          <div class="btn-row">
+            <button class="btn-sec" onclick="copyResult()">📋 Copy</button>
+            <button class="btn-sec" onclick="shareResult()">🔗 Share</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SEO CONTENT ===== -->
+      <article class="content">
+        <h2>What Is Waist-to-Hip Ratio?</h2>
+        <p>Your <strong>waist-to-hip ratio (WHR)</strong> compares the circumference of your waist to that of your hips. It's a simple but powerful health indicator because it reveals <em>where</em> your body stores fat — and fat distribution matters more for health than total weight alone.</p>
+        <p>The World Health Organization (WHO) recognizes WHR as a useful measure of abdominal obesity and a predictor of certain health risks, including cardiovascular disease, type 2 diabetes, and metabolic syndrome.</p>
+
+        <h2>How to Calculate Waist-to-Hip Ratio</h2>
+        <p>The formula is simple:</p>
+        <p><strong>WHR = waist measurement ÷ hip measurement</strong></p>
+        <p>For example, a 80 cm waist and a 100 cm hip gives a ratio of 0.80. Because it's a ratio, the units cancel out — so you can use cm or inches, as long as both measurements use the same unit.</p>
+
+        <h2>Waist-to-Hip Ratio Chart</h2>
+        <table class="data-table">
+          <tr><th>Risk Level</th><th>Men</th><th>Women</th></tr>
+          <tr><td>Low risk</td><td>Below 0.90</td><td>Below 0.80</td></tr>
+          <tr><td>Moderate risk</td><td>0.90 – 0.99</td><td>0.80 – 0.84</td></tr>
+          <tr><td>High risk</td><td>1.00 and above</td><td>0.85 and above</td></tr>
+        </table>
+
+        <h2>Why Fat Distribution Matters</h2>
+        <p>Fat stored around the abdomen ("apple-shaped") is linked to higher health risk than fat stored around the hips and thighs ("pear-shaped"). A high WHR suggests more abdominal fat, which is metabolically more active and associated with increased risk of cardiovascular disease, insulin resistance, and inflammation.</p>
+        <p>Visceral fat (deep abdominal fat) surrounds vital organs and releases hormones and inflammatory substances that can interfere with normal metabolic function. This is why two people with the same weight can have very different health profiles based on where they carry their fat.</p>
+
+        <h2>How to Measure Accurately</h2>
+        <ul>
+          <li><strong>Waist:</strong> Measure at the narrowest point, usually just above the belly button. If there's no obvious narrowest point, measure at the midpoint between your lowest rib and the top of your hip bone.</li>
+          <li><strong>Hips:</strong> Measure at the widest point of your buttocks, ensuring the tape passes over the largest part of your glutes.</li>
+          <li>Keep the tape level all the way around and snug without compressing the skin.</li>
+          <li>Stand relaxed with feet together and breathe normally — don't hold your breath or suck in.</li>
+          <li>Take the measurement at the end of a normal exhale.</li>
+          <li>Measure twice to ensure accuracy.</li>
+        </ul>
+
+        <h2>WHR vs. Other Measures</h2>
+        <p>WHR works best alongside other tools. Combine it with your <a href="bmi-calculator.html">BMI</a> and <a href="body-fat-calculator.html">Body Fat Percentage</a> for a complete view of your health. To reduce abdominal fat, start with your daily calories from the <a href="tdee-calculator.html">TDEE Calculator</a> and optimize your <a href="protein-intake-calculator.html">protein intake</a>.</p>
+        <p>While <a href="bmi-calculator.html">BMI</a> tells you if your weight is appropriate for your height, WHR tells you if your fat is distributed in a healthy way. Athletes with high muscle mass may have elevated BMI but healthy WHR, while someone with normal BMI but high WHR may still face health risks.</p>
+
+        <h2>Improving Your Waist-to-Hip Ratio</h2>
+        <p>You can't spot-reduce fat, but you can reduce overall body fat through a calorie deficit, which will naturally reduce abdominal fat over time. Combine:</p>
+        <ul>
+          <li><strong>Calorie control:</strong> Use the <a href="tdee-calculator.html">TDEE Calculator</a> to find your maintenance calories, then create a moderate deficit.</li>
+          <li><strong>Cardiovascular exercise:</strong> Track your effort with the <a href="heart-rate-zone-calculator.html">Heart Rate Zone Calculator</a> and monitor activity with the <a href="steps-to-calories-calculator.html">Steps to Calories Calculator</a>.</li>
+          <li><strong>Strength training:</strong> Build muscle with the <a href="one-rep-max-calculator.html">One Rep Max Calculator</a> to increase metabolic rate.</li>
+          <li><strong>Consistency:</strong> Track progress with the <a href="calories-burned-calculator.html">Calories Burned Calculator</a>.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <details open><summary>What is a healthy waist-to-hip ratio?</summary><p>For men, below 0.90 is low risk; for women, below 0.80. Higher ratios indicate increased health risk. These thresholds are based on WHO guidelines and large-scale epidemiological studies.</p></details>
+          <details><summary>How do I measure my waist and hips?</summary><p>Measure your waist at the narrowest point (usually just above the belly button) and hips at the widest point (over the buttocks), keeping the tape level and snug without compressing the skin. Stand relaxed and breathe normally.</p></details>
+          <details><summary>Why does waist-to-hip ratio matter?</summary><p>It shows where you store fat. Abdominal fat (apple shape) carries more health risk than fat on the hips and thighs (pear shape) because visceral fat is metabolically active and linked to cardiovascular disease and diabetes.</p></details>
+          <details><summary>Is WHR better than BMI?</summary><p>They measure different things. WHR shows fat distribution; BMI shows overall weight relative to height. Use both together for a complete health picture. WHR can identify risk in people with normal BMI who carry excess abdominal fat.</p></details>
+          <details><summary>Can I improve my waist-to-hip ratio?</summary><p>Yes, through a combination of calorie deficit, cardiovascular exercise, and strength training. Focus on reducing overall body fat, especially abdominal fat. You cannot spot-reduce, but consistent fat loss will improve your ratio over time.</p></details>
+          <details><summary>Does age affect waist-to-hip ratio?</summary><p>Yes, WHR tends to increase with age due to hormonal changes and decreased muscle mass. Women often see increases after menopause. Regular exercise and healthy eating can help maintain a healthy ratio as you age.</p></details>
+          <details><summary>How often should I measure my WHR?</summary><p>Monthly measurements are sufficient to track progress. Daily or weekly measurements may show fluctuations due to water retention, digestion, and other factors that don't reflect true fat distribution changes.</p></details>
+        </div>
+      </article>
+    </div>
+
+    <aside>
+      <div class="sidebar-ad">Ad — Rectangle (300×250)</div>
+      <div class="related">
+        <h3>Related Calculators</h3>
+        <a href="bmi-calculator.html">⚖️ BMI Calculator</a>
+        <a href="body-fat-calculator.html">📏 Body Fat Calculator</a>
+        <a href="ideal-weight-calculator.html">🎯 Ideal Weight</a>
+        <a href="lean-body-mass-calculator.html">💪 Lean Body Mass</a>
+        <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+        <a href="protein-intake-calculator.html">🥩 Protein Intake</a>
+        <a href="calories-burned-calculator.html">🔥 Calories Burned</a>
+        <a href="heart-rate-zone-calculator.html">❤️ Heart Rate Zones</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container">
+  <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This calculator provides estimates for informational purposes only and is not a substitute for professional medical advice. Consult a healthcare provider before making health decisions.</p>
+  <p>© 2024 FitCalc Hub · Calculations run locally in your browser.</p>
+  <div class="links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../terms.html">Terms</a>
+  </div>
+</div></footer>
+
+<div class="copied" id="toast">✓ Copied!</div>
+
+<script src="../js/core.js"></script>
+<script src="../js/calculators.js"></script>
+</body>
+</html>

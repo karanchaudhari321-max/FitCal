@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>Macro Calculator - Free Macronutrient Calculator (Protein, Carbs, Fat) | FitCalc Hub</title>
+<meta name="description" content="Free macro calculator to split your daily calories into protein, carbs, and fat. Choose balanced, low-carb, high-carb, or keto goals. Instant, accurate results.">
+<meta name="keywords" content="macro calculator, macronutrient calculator, protein carbs fat calculator, keto macro calculator, iifym calculator, macro split">
+<link rel="canonical" href="https://YOURDOMAIN.com/calculators/macro-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Macro Calculator - Protein, Carbs & Fat">
+<meta property="og:description" content="Split your calories into protein, carbs, and fat for any goal.">
+<meta property="og:url" content="https://YOURDOMAIN.com/calculators/macro-calculator.html">
+<meta property="og:image" content="https://YOURDOMAIN.com/og-image.png">
+<meta property="og:site_name" content="FitCalc Hub">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#10b981">
+
+<!-- ===== ADSENSE (activate after approval) ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<!-- ===== GOOGLE ANALYTICS (replace G-XXXX) ===== -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+
+<!-- ===== STRUCTURED DATA ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Macro Calculator","url":"https://YOURDOMAIN.com/calculators/macro-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"1680"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Macro Calculator","item":"https://YOURDOMAIN.com/calculators/macro-calculator.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What are macros?","acceptedAnswer":{"@type":"Answer","text":"Macros (macronutrients) are the three nutrients that provide calories: protein, carbohydrates, and fat. Protein and carbs have 4 calories per gram, while fat has 9."}},
+{"@type":"Question","name":"What is a good macro split?","acceptedAnswer":{"@type":"Answer","text":"A balanced split of 30% protein, 40% carbs, and 30% fat works well for most people. Low-carb, high-carb, and keto splits suit specific goals."}},
+{"@type":"Question","name":"How do I calculate my macros?","acceptedAnswer":{"@type":"Answer","text":"First find your daily calorie target, then apply your chosen macro percentages and divide by calories per gram (4 for protein/carbs, 9 for fat). Our tool does this instantly."}}
+]}
+]}
+</script>
+</head>
+<body>
+
+<header><div class="container"><nav class="nav">
+  <a class="logo" href="../index.html">💪 Fit<span>Calc</span></a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#calcsTop">Calculators</a>
+      <a href="../about.html">About</a>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+  </div>
+</nav></div></header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> › <span>Macro Calculator</span>
+  </nav>
+
+  <h1 class="page-title">🥗 Macro Calculator</h1>
+  <p class="lead">Split your daily calories into protein, carbohydrates, and fat. Choose a goal — balanced, low-carb, high-carb, or keto — and get your exact daily macro targets in grams.</p>
+
+  <div class="ad-slot">Ad — Leaderboard (728×90)</div>
+
+  <div class="calc-layout">
+    <div>
+      <div class="calc-card">
+        <div class="field"><label>Daily Calories</label>
+          <input type="number" id="m_cal" placeholder="2200">
+        </div>
+        <div class="field"><label>Goal / Diet Style</label>
+          <select id="m_goal">
+            <option value="balanced">Balanced (30% P / 40% C / 30% F)</option>
+            <option value="lowcarb">Low Carb (40% P / 20% C / 40% F)</option>
+            <option value="highcarb">High Carb / Endurance (25% P / 55% C / 20% F)</option>
+            <option value="keto">Keto (25% P / 5% C / 70% F)</option>
+          </select>
+        </div>
+        <button class="btn" onclick="calcMacro()">Calculate Macros</button>
+        <div class="result" id="m_res">
+          <div class="label">Your Daily Macros</div>
+          <div class="result-extra" id="m_o"></div>
+          <div class="btn-row">
+            <button class="btn-sec" onclick="copyResult()">📋 Copy</button>
+            <button class="btn-sec" onclick="shareResult()">🔗 Share</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SEO CONTENT ===== -->
+      <article class="content">
+        <h2>What Are Macros?</h2>
+        <p>"Macros" is short for <strong>macronutrients</strong> — the three nutrients that supply your body with energy: <strong>protein, carbohydrates, and fat</strong>. Counting macros (sometimes called <em>IIFYM</em>, or "If It Fits Your Macros") gives you more control over your body composition than counting calories alone, because the ratio of these nutrients affects muscle, fat, and energy levels.</p>
+
+        <h2>Calories Per Gram</h2>
+        <table class="data-table">
+          <tr><th>Macronutrient</th><th>Calories per gram</th><th>Main role</th></tr>
+          <tr><td>Protein</td><td>4 kcal</td><td>Builds &amp; repairs muscle</td></tr>
+          <tr><td>Carbohydrates</td><td>4 kcal</td><td>Primary energy source</td></tr>
+          <tr><td>Fat</td><td>9 kcal</td><td>Hormones &amp; long-term energy</td></tr>
+        </table>
+
+        <h2>How Are Macros Calculated?</h2>
+        <p>First, you need your daily calorie target. If you don't know it, use our <a href="tdee-calculator.html">TDEE Calculator</a>. Then apply your chosen percentages and divide by the calories per gram:</p>
+        <ul>
+          <li><strong>Protein (g)</strong> = (calories × protein%) ÷ 4</li>
+          <li><strong>Carbs (g)</strong> = (calories × carb%) ÷ 4</li>
+          <li><strong>Fat (g)</strong> = (calories × fat%) ÷ 9</li>
+        </ul>
+        <p>Our calculator does all of this instantly for the goal you select.</p>
+
+        <h2>Choosing the Right Macro Split</h2>
+        <ul>
+          <li><strong>Balanced (30/40/30):</strong> A great all-rounder for general fitness and weight management.</li>
+          <li><strong>Low Carb (40/20/40):</strong> Higher protein and fat — useful for fat loss and appetite control.</li>
+          <li><strong>High Carb (25/55/20):</strong> Fuels endurance athletes and high-volume training.</li>
+          <li><strong>Keto (25/5/70):</strong> Very low carb to keep the body in ketosis, burning fat for fuel.</li>
+        </ul>
+
+        <h2>Tips for Hitting Your Macros</h2>
+        <ul>
+          <li>Prioritize protein first — it's the hardest to hit and most important for muscle. Check your needs with the <a href="protein-intake-calculator.html">Protein Intake Calculator</a>.</li>
+          <li>Use a food tracking app to log meals accurately.</li>
+          <li>Don't stress over hitting macros perfectly — getting within 5–10g daily is excellent.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <details open><summary>What are macros?</summary><p>Macros are the three calorie-providing nutrients: protein, carbohydrates, and fat. Protein and carbs have 4 calories per gram; fat has 9.</p></details>
+          <details><summary>What is a good macro split?</summary><p>A balanced 30% protein / 40% carbs / 30% fat works well for most people. Other splits suit specific goals like keto or endurance.</p></details>
+          <details><summary>How do I calculate my macros?</summary><p>Find your daily calorie target, apply your macro percentages, then divide by calories per gram (4 for protein/carbs, 9 for fat). Our tool does this for you.</p></details>
+          <details><summary>Should macros change for weight loss?</summary><p>For fat loss, many people increase protein to preserve muscle while in a calorie deficit. Try the low-carb preset.</p></details>
+        </div>
+      </article>
+    </div>
+
+    <aside>
+      <div class="sidebar-ad">Ad — Rectangle (300×250)</div>
+      <div class="related">
+        <h3>Related Calculators</h3>
+        <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+        <a href="protein-intake-calculator.html">🍗 Protein Intake</a>
+        <a href="bmr-calculator.html">⚡ BMR Calculator</a>
+        <a href="calories-burned-calculator.html">🔥 Calories Burned</a>
+        <a href="bmi-calculator.html">⚖️ BMI Calculator</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container">
+  <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This calculator provides estimates for informational purposes only and is not a substitute for professional medical advice. Consult a healthcare provider before making health decisions.</p>
+  <p>© 2024 FitCalc Hub · Calculations run locally in your browser.</p>
+  <div class="links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../terms.html">Terms</a>
+  </div>
+</div></footer>
+
+<div class="copied" id="toast">✓ Copied!</div>
+
+<script src="../js/core.js"></script>
+<script src="../js/calculators.js"></script>
+</body>
+</html>

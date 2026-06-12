@@ -1,0 +1,34 @@
+fitcalc-hub/
+├── index.html
+├── robots.txt
+├── sitemap.xml
+├── site.webmanifest
+├── privacy.html
+├── terms.html
+├── about.html
+├── contact.html
+├── path.txt
+├── css/
+│   └── style.css
+├── js/
+│   ├── core.js
+│   └── calculators.js
+└── calculators/
+    ├── bmi-calculator.html
+    ├── bmr-calculator.html
+    ├── body-fat-calculator.html
+    ├── calories-burned-calculator.html
+    ├── heart-rate-zone-calculator.html
+    ├── ideal-weight-calculator.html
+    ├── intermittent-fasting-timer.html
+    ├── lean-body-mass-calculator.html
+    ├── one-rep-max-calculator.html
+    ├── ovulation-calculator.html
+    ├── pregnancy-due-date-calculator.html
+    ├── pregnancy-weight-gain-calculator.html
+    ├── protein-intake-calculator.html
+    ├── running-pace-calculator.html
+    ├── steps-to-calories-calculator.html
+    ├── tdee-calculator.html
+    ├── waist-to-hip-ratio-calculator.html
+    └── water-intake-calculator.html

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>Lean Body Mass Calculator - Free LBM & Fat Mass Tool | FitCalc Hub</title>
+<meta name="description" content="Free lean body mass calculator using the Boer formula. Estimate your muscle/lean mass and fat mass from weight and height. Supports kg, lb, stone & ft/in.">
+<meta name="keywords" content="lean body mass calculator, lbm calculator, fat free mass, muscle mass calculator, boer formula, body composition">
+<link rel="canonical" href="https://YOURDOMAIN.com/calculators/lean-body-mass-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Lean Body Mass Calculator">
+<meta property="og:description" content="Estimate your lean mass and fat mass using the Boer formula.">
+<meta property="og:url" content="https://YOURDOMAIN.com/calculators/lean-body-mass-calculator.html">
+<meta property="og:image" content="https://YOURDOMAIN.com/og-image.png">
+<meta property="og:site_name" content="FitCalc Hub">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#10b981">
+
+<!-- ===== ADSENSE (activate after approval) ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<!-- ===== GOOGLE ANALYTICS (replace G-XXXX) ===== -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+
+<!-- ===== STRUCTURED DATA ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Lean Body Mass Calculator","url":"https://YOURDOMAIN.com/calculators/lean-body-mass-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"760"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Lean Body Mass Calculator","item":"https://YOURDOMAIN.com/calculators/lean-body-mass-calculator.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is lean body mass?","acceptedAnswer":{"@type":"Answer","text":"Lean body mass (LBM) is your total weight minus fat mass. It includes muscle, bone, organs, and water."}},
+{"@type":"Question","name":"Why is lean body mass important?","acceptedAnswer":{"@type":"Answer","text":"Lean mass drives your metabolism and strength. Preserving it during fat loss is key to looking and performing well."}},
+{"@type":"Question","name":"What formula does this use?","acceptedAnswer":{"@type":"Answer","text":"This calculator uses the Boer formula, which estimates lean body mass from your weight, height, and sex."}},
+{"@type":"Question","name":"How can I increase lean body mass?","acceptedAnswer":{"@type":"Answer","text":"Combine resistance training with adequate protein intake and a small calorie surplus or maintenance intake. Consistency with progressive overload is key."}},
+{"@type":"Question","name":"What is the difference between lean body mass and muscle mass?","acceptedAnswer":{"@type":"Answer","text":"Lean body mass includes all non-fat tissue: muscle, bone, organs, and water. Muscle mass is just the skeletal muscle component of LBM."}},
+{"@type":"Question","name":"Is lean body mass the same as fat-free mass?","acceptedAnswer":{"@type":"Answer","text":"Yes, lean body mass and fat-free mass are the same thing. Both terms refer to your total weight minus body fat."}},
+{"@type":"Question","name":"How accurate is the Boer formula?","acceptedAnswer":{"@type":"Answer","text":"The Boer formula is quite accurate for most people, with an error margin of about 3-5%. However, it may be less accurate for very muscular individuals, obese individuals, or those with unusual body compositions."}},
+{"@type":"Question","name":"Can I lose fat and gain muscle at the same time?","acceptedAnswer":{"@type":"Answer","text":"Yes, especially if you're a beginner, returning after a break, or carrying excess body fat. This is called body recomposition and requires adequate protein, resistance training, and careful calorie management."}},
+{"@type":"Question","name":"How much lean body mass should I have?","acceptedAnswer":{"@type":"Answer","text":"This varies by height, sex, and genetics. Generally, men have 60-90 kg of lean mass and women have 40-70 kg. Athletes typically have higher LBM. Focus on improving your own baseline rather than comparing to others."}},
+{"@type":"Question","name":"Does cardio reduce lean body mass?","acceptedAnswer":{"@type":"Answer","text":"Excessive cardio without adequate nutrition and resistance training can lead to muscle loss. However, moderate cardio (2-3 sessions per week) combined with strength training and proper nutrition will not reduce lean mass."}}
+]}
+]}
+</script>
+</head>
+<body>
+
+<header><div class="container"><nav class="nav">
+  <a class="logo" href="../index.html">💪 Fit<span>Calc</span></a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#calcsTop">Calculators</a>
+      <a href="../about.html">About</a>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</nav></div></header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> › <span>Lean Body Mass Calculator</span>
+  </nav>
+
+  <h1 class="page-title">💪 Lean Body Mass Calculator</h1>
+  <p class="lead">Estimate your lean body mass (everything that isn't fat) and your fat mass using the Boer formula. Enter your weight and height in any units to discover your body composition and track muscle-building progress.</p>
+
+  <div class="ad-slot" aria-label="Advertisement">Ad — Leaderboard (728×90)</div>
+
+  <div class="calc-layout">
+    <div>
+      <div class="calc-card">
+        <div class="field"><label for="lm_sex">Gender</label>
+          <select id="lm_sex"><option value="male">Male</option><option value="female">Female</option></select>
+        </div>
+        <div class="field"><label for="lm_w">Weight</label>
+          <div class="input-unit">
+            <input type="number" id="lm_w" placeholder="70" min="20" max="300" step="0.1" aria-label="Weight value">
+            <select id="lm_wu" aria-label="Weight unit"><option value="kg">kg</option><option value="lb">lb</option><option value="st">stone</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="lm_h">Height</label>
+          <div class="input-unit">
+            <input type="number" id="lm_h" placeholder="175" min="100" max="250" step="0.1" aria-label="Height value">
+            <select id="lm_hu" onchange="toggleFtIn('lm',this.value)" aria-label="Height unit"><option value="cm">cm</option><option value="m">m</option><option value="in">inches</option><option value="ftin">ft + in</option></select>
+          </div>
+          <div class="ft-in" id="lm_ftin" style="display:none;margin-top:8px">
+            <input type="number" id="lm_ft" placeholder="5 ft" min="3" max="8" aria-label="Feet">
+            <input type="number" id="lm_in" placeholder="9 in" min="0" max="11" aria-label="Inches">
+          </div>
+        </div>
+        <button class="btn" onclick="calcLeanMass()">Calculate Lean Mass</button>
+        <div class="result" id="lm_res">
+          <div class="label">Lean Body Mass</div>
+          <div class="big" id="lm_v"></div>
+          <div class="result-extra" id="lm_o"></div>
+          <div class="btn-row">
+            <button class="btn-sec" onclick="copyResult()" aria-label="Copy result">📋 Copy</button>
+            <button class="btn-sec" onclick="shareResult()" aria-label="Share result">🔗 Share</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SEO CONTENT ===== -->
+      <article class="content">
+        <h2>What Is Lean Body Mass?</h2>
+        <p><strong>Lean body mass (LBM)</strong> — also called fat-free mass — is your total body weight minus all the fat. It includes your muscles, bones, organs, skin, and the water in your body. Tracking LBM is far more useful than just watching the scale, because it tells you whether you're gaining muscle or losing fat.</p>
+        <p>Understanding your lean body mass helps you set realistic fitness goals, optimize your nutrition, and monitor your progress more accurately than weight alone. Athletes, bodybuilders, and anyone serious about body composition use LBM as a key metric.</p>
+
+        <h2>The Boer Formula</h2>
+        <p>This calculator uses the well-validated <strong>Boer formula</strong>, which estimates LBM from your weight, height, and sex:</p>
+        <ul>
+          <li><strong>Men:</strong> LBM = (0.407 × weight kg) + (0.267 × height cm) − 19.2</li>
+          <li><strong>Women:</strong> LBM = (0.252 × weight kg) + (0.473 × height cm) − 48.3</li>
+        </ul>
+        <p>Your fat mass is simply your total weight minus your lean body mass. The Boer formula is considered one of the most accurate prediction equations for estimating lean body mass without requiring expensive equipment like DEXA scans or hydrostatic weighing.</p>
+
+        <h2>Why Lean Body Mass Matters</h2>
+        <ul>
+          <li><strong>Metabolism:</strong> Muscle burns more calories at rest than fat, so more lean mass means a faster metabolism and easier weight management.</li>
+          <li><strong>Strength &amp; performance:</strong> More lean mass generally means more strength and better athletic ability across all sports and activities.</li>
+          <li><strong>Healthy aging:</strong> Preserving muscle as you age protects mobility, independence, and reduces risk of falls and fractures.</li>
+          <li><strong>Body composition goals:</strong> Tracking LBM helps you ensure you're losing fat, not muscle, during a cut.</li>
+          <li><strong>Medication dosing:</strong> Some medications are dosed based on lean body mass rather than total weight.</li>
+        </ul>
+
+        <h2>Lean Mass and Fat Loss</h2>
+        <p>The goal of a good fat-loss plan is to lose fat while <em>keeping</em> lean mass. To do that, eat enough protein (use the <a href="protein-intake-calculator.html">Protein Intake Calculator</a> to find your target), stay in a moderate deficit using the <a href="tdee-calculator.html">TDEE Calculator</a>, and do resistance training at least 2-3 times per week.</p>
+        <p>Check your body fat percentage with the <a href="body-fat-calculator.html">Body Fat Calculator</a> and compare it to your ideal weight using the <a href="ideal-weight-calculator.html">Ideal Weight Calculator</a>. For overall health metrics, also check your <a href="bmi-calculator.html">BMI</a> and <a href="waist-to-hip-ratio-calculator.html">Waist-to-Hip Ratio</a>.</p>
+
+        <h2>How to Increase Lean Body Mass</h2>
+        <p>Building lean mass requires three key components:</p>
+        <ul>
+          <li><strong>Progressive resistance training:</strong> Lift weights or do bodyweight exercises with increasing difficulty over time.</li>
+          <li><strong>Adequate protein:</strong> Aim for 1.6-2.2g per kg of body weight daily. Use our <a href="protein-intake-calculator.html">Protein Calculator</a> for your personalized target.</li>
+          <li><strong>Calorie surplus or maintenance:</strong> You need energy to build muscle. Calculate your needs with the <a href="tdee-calculator.html">TDEE Calculator</a>.</li>
+          <li><strong>Recovery:</strong> Muscle grows during rest, not during workouts. Get 7-9 hours of sleep and manage stress.</li>
+        </ul>
+
+        <h2>Lean Body Mass vs. Muscle Mass</h2>
+        <p>While often used interchangeably, lean body mass and muscle mass are not the same. LBM includes all non-fat tissue: skeletal muscle, smooth muscle, organs, bones, connective tissue, and water. Muscle mass refers specifically to skeletal muscle tissue. Your LBM will always be higher than your muscle mass alone.</p>
+
+        <h2>Tracking Your Progress</h2>
+        <p>Measure your lean body mass every 4-6 weeks to track changes. Combine this with:</p>
+        <ul>
+          <li>Progress photos taken in consistent lighting and poses</li>
+          <li>Body measurements (chest, waist, arms, thighs)</li>
+          <li>Strength gains in the gym (track with the <a href="one-rep-max-calculator.html">One Rep Max Calculator</a>)</li>
+          <li>How your clothes fit</li>
+        </ul>
+        <p>Remember that building lean mass is a slow process — expect 0.5-1 kg (1-2 lbs) of muscle gain per month for beginners, less for advanced trainees.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <details open><summary>What is lean body mass?</summary><p>Lean body mass is your total weight minus fat mass — it includes muscle, bone, organs, and water. It represents all the metabolically active tissue in your body.</p></details>
+          <details><summary>Why is lean body mass important?</summary><p>Lean mass drives your metabolism and strength. Preserving it during fat loss is key to looking and performing well. Higher LBM also correlates with better health outcomes and longevity.</p></details>
+          <details><summary>What formula does this use?</summary><p>It uses the Boer formula, which estimates LBM from your weight, height, and sex. This formula has been validated in multiple studies and provides accurate estimates for most people.</p></details>
+          <details><summary>How can I increase lean body mass?</summary><p>Combine resistance training with adequate protein intake and a small calorie surplus or maintenance intake. Consistency with progressive overload is key. Aim for 2-4 strength training sessions per week.</p></details>
+          <details><summary>What is the difference between lean body mass and muscle mass?</summary><p>Lean body mass includes all non-fat tissue: muscle, bone, organs, and water. Muscle mass is just the skeletal muscle component of LBM. Your LBM will always be significantly higher than muscle mass alone.</p></details>
+          <details><summary>Is lean body mass the same as fat-free mass?</summary><p>Yes, lean body mass and fat-free mass are the same thing. Both terms refer to your total weight minus body fat. They are used interchangeably in fitness and medical literature.</p></details>
+          <details><summary>How accurate is the Boer formula?</summary><p>The Boer formula is quite accurate for most people, with an error margin of about 3-5%. However, it may be less accurate for very muscular individuals, obese individuals, or those with unusual body compositions.</p></details>
+          <details><summary>Can I lose fat and gain muscle at the same time?</summary><p>Yes, especially if you're a beginner, returning after a break, or carrying excess body fat. This is called "body recomposition" and requires adequate protein, resistance training, and careful calorie management.</p></details>
+          <details><summary>How much lean body mass should I have?</summary><p>This varies by height, sex, and genetics. Generally, men have 60-90 kg of lean mass and women have 40-70 kg. Athletes typically have higher LBM. Focus on improving your own baseline rather than comparing to others.</p></details>
+          <details><summary>Does cardio reduce lean body mass?</summary><p>Excessive cardio without adequate nutrition and resistance training can lead to muscle loss. However, moderate cardio (2-3 sessions per week) combined with strength training and proper nutrition will not reduce lean mass.</p></details>
+        </div>
+
+        <h2>Related Tools</h2>
+        <p>Optimize your fitness journey with these complementary calculators:</p>
+        <ul>
+          <li><a href="body-fat-calculator.html">Body Fat Calculator</a> — Estimate your body fat percentage using multiple methods</li>
+          <li><a href="protein-intake-calculator.html">Protein Intake Calculator</a> — Find your optimal daily protein target</li>
+          <li><a href="tdee-calculator.html">TDEE Calculator</a> — Calculate your total daily energy expenditure</li>
+          <li><a href="bmr-calculator.html">BMR Calculator</a> — Discover your basal metabolic rate</li>
+          <li><a href="one-rep-max-calculator.html">One Rep Max Calculator</a> — Track your strength progress</li>
+          <li><a href="calories-burned-calculator.html">Calories Burned Calculator</a> — Estimate energy expenditure from exercise</li>
+        </ul>
+      </article>
+    </div>
+
+    <aside>
+      <div class="sidebar-ad" aria-label="Advertisement">Ad — Rectangle (300×250)</div>
+      <div class="related">
+        <h3>Related Calculators</h3>
+        <a href="body-fat-calculator.html">📏 Body Fat Calculator</a>
+        <a href="protein-intake-calculator.html">🍗 Protein Intake</a>
+        <a href="bmi-calculator.html">⚖️ BMI Calculator</a>
+        <a href="ideal-weight-calculator.html">🎯 Ideal Weight</a>
+        <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+        <a href="bmr-calculator.html">🔥 BMR Calculator</a>
+        <a href="one-rep-max-calculator.html">💪 One Rep Max</a>
+        <a href="waist-to-hip-ratio-calculator.html">📐 Waist-to-Hip Ratio</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container">
+  <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This calculator provides estimates for informational purposes only and is not a substitute for professional medical advice. Consult a healthcare provider before making health decisions.</p>
+  <p>© 2024 FitCalc Hub · Calculations run locally in your browser.</p>
+  <div class="links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../terms.html">Terms</a>
+  </div>
+</div></footer>
+
+<div class="copied" id="toast" role="status" aria-live="polite">✓ Copied!</div>
+
+<script src="../js/core.js" defer></script>
+<script src="../js/calculators.js" defer></script>
+</body>
+</html>

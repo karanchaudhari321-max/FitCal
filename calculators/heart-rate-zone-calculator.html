@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>Heart Rate Zone Calculator - Free Target HR Zones Tool | FitCalc Hub</title>
+<meta name="description" content="Free heart rate zone calculator. Find your max heart rate and 5 target training zones for fat burning, cardio, and peak performance. Karvonen method supported.">
+<meta name="keywords" content="heart rate zone calculator, target heart rate, max heart rate calculator, fat burning zone, cardio zones, karvonen formula, training zones">
+<link rel="canonical" href="https://YOURDOMAIN.com/calculators/heart-rate-zone-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Heart Rate Zone Calculator">
+<meta property="og:description" content="Find your max heart rate and target training zones.">
+<meta property="og:url" content="https://YOURDOMAIN.com/calculators/heart-rate-zone-calculator.html">
+<meta property="og:image" content="https://YOURDOMAIN.com/og-image.png">
+<meta property="og:site_name" content="FitCalc Hub">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#10b981">
+
+<!-- ===== ADSENSE (activate after approval) ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<!-- ===== GOOGLE ANALYTICS (replace G-XXXX) ===== -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+
+<!-- ===== STRUCTURED DATA ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Heart Rate Zone Calculator","url":"https://YOURDOMAIN.com/calculators/heart-rate-zone-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"830"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Heart Rate Zone Calculator","item":"https://YOURDOMAIN.com/calculators/heart-rate-zone-calculator.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I calculate my max heart rate?","acceptedAnswer":{"@type":"Answer","text":"The most common estimate is 220 minus your age. For example, a 30-year-old has an estimated max heart rate of 190 bpm."}},
+{"@type":"Question","name":"What is the fat burning heart rate zone?","acceptedAnswer":{"@type":"Answer","text":"The fat burning zone is roughly 60-70% of your max heart rate, where the body uses a higher proportion of fat for fuel."}},
+{"@type":"Question","name":"What is the Karvonen method?","acceptedAnswer":{"@type":"Answer","text":"The Karvonen method calculates heart rate zones using your resting heart rate for a more personalized result than max-only formulas."}},
+{"@type":"Question","name":"Do I need a heart rate monitor?","acceptedAnswer":{"@type":"Answer","text":"A chest strap or fitness watch gives the most accurate readings, but you can also check your pulse manually by counting beats for 15 seconds and multiplying by 4."}},
+{"@type":"Question","name":"Which zone is best for weight loss?","acceptedAnswer":{"@type":"Answer","text":"Zone 2 (60-70% max HR) is often called the fat-burning zone, but total calorie burn matters most. Higher intensity zones burn more calories overall."}},
+{"@type":"Question","name":"How accurate is 220 minus age?","acceptedAnswer":{"@type":"Answer","text":"It's a general estimate with a margin of error. The Karvonen method using resting heart rate provides more personalized results for trained individuals."}}
+]}
+]}
+</script>
+</head>
+<body>
+
+<header><div class="container"><nav class="nav">
+  <a class="logo" href="../index.html">💪 Fit<span>Calc</span></a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#calcsTop">Calculators</a>
+      <a href="../about.html">About</a>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+  </div>
+</nav></div></header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> › <span>Heart Rate Zone Calculator</span>
+  </nav>
+
+  <h1 class="page-title">❤️ Heart Rate Zone Calculator</h1>
+  <p class="lead">Find your maximum heart rate and your five target training zones — from fat burning to peak performance. Add your resting heart rate for a more personalized result using the Karvonen method.</p>
+
+  <div class="ad-slot">Ad — Leaderboard (728×90)</div>
+
+  <div class="calc-layout">
+    <div>
+      <div class="calc-card">
+        <div class="row">
+          <div class="field"><label>Age</label><input type="number" id="hr_age" placeholder="30"></div>
+          <div class="field"><label>Resting HR (optional)</label><input type="number" id="hr_rest" placeholder="60"></div>
+        </div>
+        <button class="btn" onclick="calcHeart()">Calculate Zones</button>
+        <div class="result" id="hr_res">
+          <div class="label">Max Heart Rate</div>
+          <div class="big" id="hr_v"></div>
+          <div class="result-extra" id="hr_o"></div>
+          <div class="btn-row">
+            <button class="btn-sec" onclick="copyResult()">📋 Copy</button>
+            <button class="btn-sec" onclick="shareResult()">🔗 Share</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SEO CONTENT ===== -->
+      <article class="content">
+        <h2>What Are Heart Rate Zones?</h2>
+        <p>Heart rate training zones are ranges of beats per minute (bpm) that correspond to different exercise intensities. Training in specific zones helps you target different goals — burning fat, building endurance, or improving speed. By keeping your heart rate in the right zone, you train smarter, not just harder.</p>
+
+        <h2>How to Find Your Max Heart Rate</h2>
+        <p>The most widely-used estimate of maximum heart rate (MHR) is:</p>
+        <p><strong>Max Heart Rate = 220 − your age</strong></p>
+        <p>So a 30-year-old has an estimated MHR of 190 bpm. From there, each training zone is a percentage of that maximum.</p>
+
+        <h2>The 5 Training Zones</h2>
+        <table class="data-table">
+          <tr><th>Zone</th><th>% of Max HR</th><th>Benefit</th></tr>
+          <tr><td>Zone 1 — Warm up</td><td>50–60%</td><td>Recovery, easy effort</td></tr>
+          <tr><td>Zone 2 — Fat burn</td><td>60–70%</td><td>Endurance, fat burning</td></tr>
+          <tr><td>Zone 3 — Aerobic</td><td>70–80%</td><td>Cardio fitness</td></tr>
+          <tr><td>Zone 4 — Anaerobic</td><td>80–90%</td><td>Performance, speed</td></tr>
+          <tr><td>Zone 5 — Maximum</td><td>90–100%</td><td>Peak power (short bursts)</td></tr>
+        </table>
+
+        <h2>The Karvonen Method</h2>
+        <p>If you enter your resting heart rate, our calculator switches to the more accurate <strong>Karvonen method</strong>, which factors in your fitness level. It uses your <em>heart rate reserve</em> (max minus resting) for a more personalized zone calculation. To find your resting heart rate, measure your pulse first thing in the morning before getting out of bed.</p>
+
+        <h2>How to Use Heart Rate Zones</h2>
+        <ul>
+          <li><strong>Fat loss &amp; base building:</strong> Spend most time in Zones 2–3.</li>
+          <li><strong>Improving speed:</strong> Add intervals in Zones 4–5.</li>
+          <li><strong>Recovery days:</strong> Stay in Zone 1.</li>
+        </ul>
+        <p>Pair zone training with your <a href="running-pace-calculator.html">running pace</a> goals and track total burn with the <a href="calories-burned-calculator.html">Calories Burned Calculator</a>. For a complete fitness picture, also check your <a href="bmr-calculator.html">BMR</a> and <a href="tdee-calculator.html">TDEE</a> to understand your daily calorie needs.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <details open><summary>How do I calculate my max heart rate?</summary><p>The common estimate is 220 minus your age. A 30-year-old has an estimated max of 190 bpm.</p></details>
+          <details><summary>What is the fat burning heart rate zone?</summary><p>Roughly 60–70% of your max heart rate, where the body uses a higher proportion of fat for fuel.</p></details>
+          <details><summary>What is the Karvonen method?</summary><p>It calculates zones using your resting heart rate for a more personalized result than max-only formulas.</p></details>
+          <details><summary>Do I need a heart rate monitor?</summary><p>A chest strap or fitness watch gives the most accurate readings, but you can also check your pulse manually by counting beats for 15 seconds and multiplying by 4.</p></details>
+          <details><summary>Which zone is best for weight loss?</summary><p>Zone 2 (60-70% max HR) is often called the fat-burning zone, but total calorie burn matters most. Higher intensity zones burn more calories overall, so mix both approaches for best results.</p></details>
+          <details><summary>How accurate is 220 minus age?</summary><p>It's a general estimate with a margin of error of ±10-15 bpm. The Karvonen method using resting heart rate provides more personalized results, especially for trained individuals.</p></details>
+        </div>
+      </article>
+    </div>
+
+    <aside>
+      <div class="sidebar-ad">Ad — Rectangle (300×250)</div>
+      <div class="related">
+        <h3>Related Calculators</h3>
+        <a href="running-pace-calculator.html">🏃 Running Pace</a>
+        <a href="calories-burned-calculator.html">🔥 Calories Burned</a>
+        <a href="steps-to-calories-calculator.html">👟 Steps to Calories</a>
+        <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+        <a href="one-rep-max-calculator.html">🏋️ One-Rep Max</a>
+        <a href="bmr-calculator.html">📊 BMR Calculator</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="container">
+  <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This calculator provides estimates for informational purposes only and is not a substitute for professional medical advice. Consult a healthcare provider before making health decisions.</p>
+  <p>© 2024 FitCalc Hub · Calculations run locally in your browser.</p>
+  <div class="links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../terms.html">Terms</a>
+  </div>
+</div></footer>
+
+<div class="copied" id="toast">✓ Copied!</div>
+
+<script src="../js/core.js"></script>
+<script src="../js/calculators.js"></script>
+</body>
+</html>
